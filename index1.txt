@@ -1,5 +1,5 @@
 ghi.
 gui rev2 online offline
 rev1.
-rev2.dev1
- i am the only  developer1.
+rev2.dev
+ i am the only  developer.
